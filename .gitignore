@@ -9,4 +9,3 @@ target/
 .project
 .classpath
 *.DS_Store
-application-prod.properties
